@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "b2b-leads-finder": {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=call-actor,fetch-actor-details,b2bsearch/b2b-leads-finder,b2bsearch/b2b-leads-with-phones,b2bsearch/people-database-search,b2bsearch/sales-navigator-search&client=b2b-leads-finder"
+    }
+  }
+}
