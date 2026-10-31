@@ -21,13 +21,39 @@ Apify account; people without an email or number are skipped free.
 | `call-actor` | other b2bsearch Actors by id: `b2bsearch/domain-to-decision-makers` (ranked decision makers at a list of domains, with email where on record), `b2bsearch/linkedin-to-phone` (mobile numbers for leads you already have) | $3.20 per person found; $12 to $9 per number found |
 | `fetch-actor-details` | an Actor's input schema and README | free |
 
-Five skills teach the agent the method ([skills/](skills/)):
+Six skills teach the agent the method ([skills/](skills/)):
 
 - `leads-playbook`: the router; count, sample, full list, cost before each paid step.
 - `leads-with-emails`: email lead lists and account-based lists.
 - `leads-with-phones`: calling lists, and numbers for a shortlist only.
 - `import-saved-search`: run a pasted Apollo or Sales Navigator search URL.
 - `weekly-top-up`: reruns without repeats, pushed to your sheet or CRM.
+- `ready-made-tasks`: tested inputs for six common lead lists (below).
+
+<!-- recipes:start -->
+## Commands and ready-made tasks
+
+Type `/` in Cursor or Claude Code (Claude Code shows them with the plugin prefix, such as
+`/b2b-leads-finder:b2b-count`). Each command runs the free count or preview first, says the
+most the run can cost, waits for your yes and then runs with a spend cap.
+
+| Command | What it does |
+|---|---|
+| `/b2b-count` | Count a B2B segment for free before buying a single row. |
+| `/leads` | Build a B2B lead list where every row has a live email, from your ideal customer profile (titles, seniority, country, company size, industry, domains) or a pasted Apollo search URL. |
+| `/call-list` | Build a cold calling list with verified mobile numbers. |
+
+The `ready-made-tasks` skill holds 6 tested inputs, each a public Apify task page:
+
+- [1. Sales leaders at mid-size US companies](https://apify.com/b2bsearch/b2b-leads-finder/examples/us-sales-leaders-with-emails)
+- [2. Small business owners](https://apify.com/b2bsearch/b2b-leads-finder/examples/small-business-owners-us-with-emails)
+- [3. Managing directors in Germany](https://apify.com/b2bsearch/b2b-leads-finder/examples/geschaeftsfuehrer-germany-with-emails)
+- [4. HR and talent leaders, or procurement managers](https://apify.com/b2bsearch/b2b-leads-finder/examples/hr-and-talent-leaders-with-work-emails)
+- [5. Rerun a search built in Apollo](https://apify.com/b2bsearch/b2b-leads-finder/examples/apollo-search-url-to-leads)
+- [6. People you can call, not just email](https://apify.com/b2bsearch/b2b-leads-with-phones/examples/us-sales-leaders-mobile-numbers)
+
+Generated from [recipes/tasks.json](https://github.com/b2bsearch/b2bsearch-plugin/blob/main/recipes/tasks.json).
+<!-- recipes:end -->
 
 ## Install
 

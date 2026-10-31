@@ -1,7 +1,7 @@
 {
   "name": "b2b-leads-finder",
   "owner": { "name": "b2bsearch" },
-  "metadata": { "description": "B2B Leads Finder: outreach-ready lead lists with emails and phone numbers as agent tools", "version": "1.0.0" },
+  "metadata": { "description": "B2B Leads Finder: outreach-ready lead lists with emails and phone numbers as agent tools", "version": "1.1.0" },
   "plugins": [
     { "name": "b2b-leads-finder", "source": "./", "description": "B2B lead finder for Cursor, Claude Code and Grok Bot. Lead generation from your ideal customer profile: a prospect list builder for cold email and cold calling lists. Lead lists with emails, B2B leads with phone numbers, saved-search import, weekly top-ups. Free counts, pay per lead on Apify." }
   ]
