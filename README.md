@@ -45,14 +45,8 @@ most the run can cost, waits for your yes and then runs with a spend cap.
 
 The `ready-made-tasks` skill holds 6 tested inputs, each a public Apify task page:
 
-- [1. Sales leaders at mid-size US companies](https://apify.com/b2bsearch/b2b-leads-finder/examples/us-sales-leaders-with-emails)
-- [2. Small business owners](https://apify.com/b2bsearch/b2b-leads-finder/examples/small-business-owners-us-with-emails)
-- [3. Managing directors in Germany](https://apify.com/b2bsearch/b2b-leads-finder/examples/geschaeftsfuehrer-germany-with-emails)
-- [4. HR and talent leaders, or procurement managers](https://apify.com/b2bsearch/b2b-leads-finder/examples/hr-and-talent-leaders-with-work-emails)
-- [5. Rerun a search built in Apollo](https://apify.com/b2bsearch/b2b-leads-finder/examples/apollo-search-url-to-leads)
-- [6. People you can call, not just email](https://apify.com/b2bsearch/b2b-leads-with-phones/examples/us-sales-leaders-mobile-numbers)
 
-Generated from [recipes/tasks.json](https://github.com/b2bsearch/b2bsearch-plugin/blob/main/recipes/tasks.json).
+Generated from [recipes/tasks.json](https://github.com/keyvwin/b2bsearch-plugin/blob/main/recipes/tasks.json).
 <!-- recipes:end -->
 
 ## Install
@@ -71,7 +65,7 @@ Marketplace → Import from Repo**), or copy the folder to
 ### Claude Code
 
 ```bash
-claude plugin marketplace add b2bsearch/b2b-leads-finder
+claude plugin marketplace add keyvwin/b2b-leads-finder
 claude plugin install b2b-leads-finder@b2b-leads-finder
 ```
 
@@ -148,14 +142,13 @@ Apify terms apply to the account you connect:
 
 Same data and the same Apify account, split by job:
 
-- [Full ICP Search](https://github.com/b2bsearch/full-icp-search): size an ideal customer profile for free, then people, leads, decision makers, companies and job postings
-- [Contact Finder](https://github.com/b2bsearch/contact-finder): emails and phone numbers for people you already have, reverse email lookup, bulk enrichment
-- [Hiring Signals](https://github.com/b2bsearch/hiring-signals): who is hiring for a role, postings that mention a technology, decision makers at hiring companies
-- [Account Signals](https://github.com/b2bsearch/account-signals): new hires and job changes at target accounts, champion tracking, lookalike companies
+- [Full ICP Search](https://github.com/keyvwin/full-icp-search): size an ideal customer profile for free, then people, leads, decision makers, companies and job postings
+- [Contact Finder](https://github.com/keyvwin/contact-finder): emails and phone numbers for people you already have, reverse email lookup, bulk enrichment
+- [Hiring Signals](https://github.com/keyvwin/hiring-signals): who is hiring for a role, postings that mention a technology, decision makers at hiring companies
+- [Account Signals](https://github.com/keyvwin/account-signals): new hires and job changes at target accounts, champion tracking, lookalike companies
 
-All of them install from one Claude Code marketplace: `claude plugin marketplace add b2bsearch/b2bsearch-plugin`.
+All of them install from one Claude Code marketplace: `claude plugin marketplace add keyvwin/b2bsearch-plugin`.
 
 ## License
 
 MIT. Issues and requests: the GitHub issue tracker of this repository. Actors and
-pricing: [apify.com/b2bsearch](https://apify.com/b2bsearch).

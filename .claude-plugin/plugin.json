@@ -2,9 +2,19 @@
   "name": "b2b-leads-finder",
   "version": "1.1.0",
   "description": "B2B lead finder for Cursor, Claude Code and Grok Bot. Lead generation from your ideal customer profile: a prospect list builder for cold email and cold calling lists. Lead lists with emails, B2B leads with phone numbers, saved-search import, weekly top-ups. Free counts, pay per lead on Apify.",
-  "author": { "name": "b2bsearch", "url": "https://apify.com/b2bsearch" },
-  "homepage": "https://apify.com/b2bsearch/b2b-leads-finder",
-  "repository": "https://github.com/b2bsearch/b2b-leads-finder",
+  "author": {
+    "name": "b2bsearch"
+  },
+  "repository": "https://github.com/keyvwin/b2b-leads-finder",
   "license": "MIT",
-  "keywords": ["b2b-leads-finder", "lead-generation", "b2b-leads", "cold-email", "cold-calling", "prospecting", "mcp", "apify"]
+  "keywords": [
+    "b2b-leads-finder",
+    "lead-generation",
+    "b2b-leads",
+    "cold-email",
+    "cold-calling",
+    "prospecting",
+    "mcp",
+    "apify"
+  ]
 }
