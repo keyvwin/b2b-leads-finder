@@ -13,7 +13,8 @@ On the Free Apify plan each Actor gives an account 500 rows a month (found rows 
 misses alike); `b2b-leads-finder`, `b2b-leads-with-phones`, `people-database-search` and
 `sales-navigator-search` return up to 25 rows per run when started through the API (which
 includes an agent, MCP, schedules and integrations) and up to 100 from the Apify Console;
-counts stay free; any paid Apify plan lifts the limits.
+other Actors return up to 100 per run. Counts and previews stay free and outside that
+allowance; any paid Apify plan lifts the limits.
 
 ## 1. Scope
 
@@ -43,6 +44,28 @@ the first list is delivered.
 `call-actor` takes `actor` (the id) and `input`. `fetch-actor-details` returns the input
 schema when a field is unclear. On `call-actor`, `callOptions.maxTotalChargeUsd` is a
 hard spend cap for the run.
+
+### Request or run
+
+`b2bsearch--b2b-leads-finder` can answer in one HTTP request instead of starting a run.
+The tool's own schema says which it is. A request tool takes `method`, `path` and `body`.
+A run tool takes the Actor's input fields directly, with `waitSecs`: the cap below does
+not apply to it. The other selected tools (`b2b-leads-with-phones`,
+`people-database-search`, `sales-navigator-search`) are run tools.
+
+A request returns the leads in the response as `{ items, summary }`, with no dataset,
+up to 25 leads. Call it with `method: "POST"`, `path: "/"` and the input fields as
+`body`. Use it for a sample or a list of 25 or fewer. Use `call-actor` with
+`b2bsearch/b2b-leads-finder` and the same input for a bigger list, a rerun with
+`excludeDatasets` (a request refuses it, and charges nothing), or anything that needs a
+dataset. A request differs from a run in three ways:
+
+- A `maxResults` or `maxPerCompany` above 25 is lowered to 25 without an error. Read
+  `summary.found` and never assume the list is as long as you asked for.
+- An account may have two requests open at a time (one on the Free plan); more get a
+  429 with a `Retry-After`. Send one request per list; a longer list is one
+  `call-actor` run, not a loop of requests.
+- It has no `callOptions.maxTotalChargeUsd`: its spend is capped by the 25 leads.
 
 ## 3. The ladder: count, sample, full list
 
@@ -81,13 +104,19 @@ hard spend cap for the run.
 4. **Full list.** Say the price of the full run (rows times the per-lead price on the
    user's plan) and wait for a yes when it is more than a few dollars. Set `maxResults`
    to what the user needs, `maxPerCompany` if one employer must not fill the list, and
-   `excludeDatasets` to the sample's dataset so nobody is paid for twice.
+   `excludeDatasets` to the sample's dataset so nobody is paid for twice (a sample taken
+   through a request leaves no dataset, so the full run may deliver those 25 people
+   again). A list over 25 leads, or any rerun with `excludeDatasets`, goes through
+   `call-actor` (see "Request or run").
 
 A list built without the count costs money to discover that the filters were wrong.
 
 ## 4. How a run comes back
 
-A tool call returns the run summary: status, `datasetId`, item count, the field list.
+A request tool (see "Request or run") answers in the same call: `items` holds the rows
+and `summary` holds `found`, `charged` and `stopped`.
+
+Every other tool call, and `call-actor`, returns the run summary: status, `datasetId`, item count, the field list.
 Most runs finish inside the call; a large one returns `RUNNING`: poll it with
 `get-actor-run`. Read rows with `get-dataset-items` (`limit`, `offset`, `fields`).
 

@@ -29,7 +29,10 @@ the user's sheet. The run summary carries the dataset id.
    left is less than this week's number, say so and propose widening before paying:
    another city or country, an adjacent title, a wider size band.
 2. **Run.** Same input, `excludeDatasets` with every id in the ledger, `maxResults` set
-   to this week's number. Say the cost first, unless it is inside the agreed cap.
+   to this week's number. If `b2bsearch--b2b-leads-finder` is a request tool in this
+   client (its schema takes `method`, `path` and `body`), a rerun with `excludeDatasets`
+   must go through `call-actor` with `b2bsearch/b2b-leads-finder`: a request refuses
+   `excludeDatasets`, charges nothing and cannot read the user's datasets. Say the cost first, unless it is inside the agreed cap.
 3. **Record.** Add the new dataset id, the date and the rows delivered to the ledger.
 4. **Push.** See below. Report: delivered, skipped and why (the `_note` rows), charged.
 

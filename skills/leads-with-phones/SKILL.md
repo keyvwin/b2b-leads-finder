@@ -21,8 +21,8 @@ Before a non-US calling list, tell the user to expect very few rows (misses are 
 | Situation | Tool | Per 1,000 (Free / Starter / Scale / Business and up) |
 |---|---|---|
 | New list, a number on every row | `b2bsearch--b2b-leads-with-phones` | lead $3 / $2.50 / $2 / $1.50, plus number $5 / $4 / $3.50 / $3 |
-| New email list, numbers where on record | `b2bsearch--b2b-leads-finder` with `includePhones: true` | lead price; numbers free until mid-November 2026, then $5 / $4 / $3.50 / $3 per lead with a number |
-| Leads already in hand, numbers for a shortlist | `b2bsearch/linkedin-to-phone` via `call-actor` | $12 / $11 / $10 / $9 per number found |
+| New email list, numbers where on record | `b2bsearch--b2b-leads-finder` with `includePhones: true` | lead price, plus number $5 / $4 / $3.50 / $3, only on leads that have one |
+| Leads already in hand, numbers for a shortlist | `b2bsearch/linkedin-to-phone` via `call-actor` | $18 / $18 / $16 / $14 per number found; a miss is free |
 
 So 1,000 leads with numbers cost $8 on the Free plan and $4.50 on Business and up. The
 tool description's price applies if it differs.
@@ -42,7 +42,8 @@ build the email list first (leads-with-emails), let the user pick, then run
 
 ## `b2bsearch--b2b-leads-with-phones`
 
-Same filters as the leads finder (`jobTitles`, `seniority`, `countries`, `cities`,
+Same filters as the leads finder (`jobTitles`, `seniority` with the title-tag levels
+`owner`, `head`, `partner`, `senior`, `entry`, `intern`, `departments`, `excludeKeywords`, `countries`, `cities`,
 `industries`, `companySizeMin` / `companySizeMax`, `companyDomains`, `keywords`,
 `emailType`, `maxPerCompany`, `excludeDatasets`, `updatedAfter`, the exclude fields and
 `apolloUrl`), plus `phoneRequired`: on (default) every lead has a number; off, a live

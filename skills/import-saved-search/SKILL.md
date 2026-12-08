@@ -73,14 +73,14 @@ Inputs: `mode` (`count` or `people`), `maxResults` (default 500), `profileDetail
 Steps: `mode: "count"` (free), then a 25-row sample with `profileDetail: "row"`, then
 the full run with the sample in `excludeDatasets`.
 
-| Tier, per 1,000 people | Until 8 Nov 2026 (Free and Starter) | From 8 Nov 2026: Free and Starter / Scale / Business and up |
-|---|---|---|
-| `row`: name, title, employer, location, email flags | $0.95 | $2 / $1.80 / $1.40 |
-| `profile`: full career profile, no contacts | $3.20 | $6 / $5.10 / $3.90 |
-| `contacts`: profile plus an email or phone that reaches the person | $8 | $10.50 / $9.15 / $7.50 |
+| Tier, per 1,000 people | Free and Starter / Scale / Business and up |
+|---|---|
+| `row`: name, title, employer, location, email flags | $2 / $1.80 / $1.40 |
+| `profile`: full career profile, no contacts | $6 / $5.10 / $3.90 |
+| `contacts`: profile plus an email or phone that reaches the person | $10.50 / $9.15 / $7.50 |
 
-Until 8 November, Scale pays 10% less and Business and up 20% less. On `contacts`, people
-without a working contact ship at the profile price. The tool description's price
+On `contacts`, people without a working contact ship at the profile price; phones and
+social links on this tier are not charged separately. The tool description's price
 applies if it differs.
 
 ### When the user wants an email on every row
@@ -90,4 +90,4 @@ row. If the URL holds only titles, regions, industries, headcount and keywords, 
 the same filters in `b2bsearch--b2b-leads-finder` (decode the URL; picked companies need
 their website domains for `companyDomains`). Show the translated filters, count both;
 if the counts are close, the leads finder delivers only people with an email, from $3
-per 1,000 on the Free plan, and skips the rest free.
+per 1,000 on the Free plan ($2.50 Starter, $2 Scale, $1.50 Business and up), and skips the rest free.

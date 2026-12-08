@@ -12,13 +12,13 @@ Apify account; people without an email or number are skipped free.
 
 ## Tools
 
-| Tool | What it does | Price per 1,000 (Free plan to Business) |
+| Tool | What it does | Price per 1,000 (Free / Starter / Scale / Business and up) |
 |---|---|---|
-| `b2bsearch--b2b-leads-finder` | leads with a live email on every row, labelled work or personal; also takes a pasted Apollo people-search URL (`apolloUrl`) | $3 to $1.50 per lead |
-| `b2bsearch--b2b-leads-with-phones` | leads with a verified mobile number and a live email on every row | $3 to $1.50 per lead, plus $5 to $3 per number |
-| `b2bsearch--people-database-search` | free counts and market breakdowns for the same filters; people rows without contacts | counts free; rows $0.95 to $0.76 |
-| `b2bsearch--sales-navigator-search` | people from a pasted Sales Navigator lead-search URL, with a free count | $0.95 to $0.76 per row; $2 to $1.40 from 8 Nov 2026 |
-| `call-actor` | other b2bsearch Actors by id: `b2bsearch/domain-to-decision-makers` (ranked decision makers at a list of domains, with email where on record), `b2bsearch/linkedin-to-phone` (mobile numbers for leads you already have) | $3.20 per person found; $12 to $9 per number found |
+| `b2bsearch--b2b-leads-finder` | leads with a live email on every row, labelled work or personal; also takes a pasted Apollo people-search URL (`apolloUrl`) | $3 / $2.50 / $2 / $1.50 per lead |
+| `b2bsearch--b2b-leads-with-phones` | leads with a verified mobile number and a live email on every row | lead $3 / $2.50 / $2 / $1.50, plus number $5 / $4 / $3.50 / $3 |
+| `b2bsearch--people-database-search` | free counts and market breakdowns for the same filters; people rows without contacts | counts free; rows $2 / $1.80 / $1.40 (Free and Starter / Scale / Business and up) |
+| `b2bsearch--sales-navigator-search` | people from a pasted Sales Navigator lead-search URL, with a free count | rows $2 / $1.80 / $1.40 (Free and Starter / Scale / Business and up) |
+| `call-actor` | other b2bsearch Actors by id: `b2bsearch/domain-to-decision-makers` (ranked decision makers at a list of domains, with email where on record), `b2bsearch/linkedin-to-phone` (mobile numbers for leads you already have) | decision makers $3.20 per person found, plus $4.80 / $4.80 / $4.30 / $3.80 per person delivered with an email; numbers $18 / $18 / $16 / $14 per number found |
 | `fetch-actor-details` | an Actor's input schema and README | free |
 
 Six skills teach the agent the method ([skills/](skills/)):
@@ -111,15 +111,19 @@ run.
 |---|---|---|---|---|
 | Lead with an email (`b2b-leads-finder`, `b2b-leads-with-phones`) | $3 | $2.50 | $2 | $1.50 |
 | Mobile number on a lead (`b2b-leads-with-phones`) | $5 | $4 | $3.50 | $3 |
-| Person row (`people-database-search`) | $0.95 | $0.95 | $0.855 | $0.76 |
-| Number found (`b2bsearch/linkedin-to-phone`) | $12 | $11 | $10 | $9 |
-| Decision maker (`domain-to-decision-makers`) | $3.20 | $3.20 | $3.20 | $3.20 |
+| Person row (`people-database-search`, `sales-navigator-search`) | $2 | $2 | $1.80 | $1.40 |
+| Number found (`b2bsearch/linkedin-to-phone`) | $18 | $18 | $16 | $14 |
+| Decision maker found (`domain-to-decision-makers`) | $3.20 | $3.20 | $3.20 | $3.20 |
+| Email on a decision maker (`domain-to-decision-makers`, `includeEmails`, on unless turned off) | $4.80 | $4.80 | $4.30 | $3.80 |
 
-`sales-navigator-search` charges the person-row prices above until 8 November 2026,
-then $2 per 1,000 rows on Free and Starter, $1.80 on Scale and $1.40 on Business and up;
-richer tiers cost more. The leads finder's `includePhones` switch is free until
-mid-November 2026, then priced like the mobile number row. The tool description's price
-applies if it differs from this table.
+On `people-database-search` and `sales-navigator-search` the person row is the `row` tier.
+`profile` (full career profile, no contacts) is $6 / $5.10 / $3.90 and `contacts` is
+$10.50 / $9.15 / $7.50 per 1,000 (Free and Starter / Scale / Business and up); phones and
+social links on the `contacts` tier are not charged separately. The leads finder's
+`includePhones` switch adds the mobile number at the mobile number price above, charged
+only on leads that have one. Social links on lead rows are free. With `includeEmails: false`
+`domain-to-decision-makers` returns people without addresses and without the email charge.
+The tool description's price applies if it differs from this table.
 
 On the Free Apify plan each Actor gives an account 500 rows a month (found rows and
 misses alike); `b2b-leads-finder`, `b2b-leads-with-phones`, `people-database-search` and
