@@ -71,3 +71,12 @@ Rows: `_status` (`found`, `no_phone`, `not_found`, `profile_removed`, `invalid`)
   Do Not Call lists, elsewhere the local equivalent. The user is responsible for
   checking them and for the consent autodialers and texts require.
 - B2B calling only; never a consumer list.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+<!-- actor-links:end -->

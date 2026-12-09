@@ -61,3 +61,12 @@ the ledger's location in the task. Agree the weekly cap once; each scheduled run
 first, stays inside the cap and reports what it did. A fixed-input schedule in the
 Apify Console does not add new datasets to `excludeDatasets`, so it would repeat
 people; let the agent run the top-up.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [LinkedIn Sales Navigator Scraper with Emails](https://apify.com/b2bsearch/sales-navigator-search)
+<!-- actor-links:end -->

@@ -91,3 +91,12 @@ the same filters in `b2bsearch--b2b-leads-finder` (decode the URL; picked compan
 their website domains for `companyDomains`). Show the translated filters, count both;
 if the counts are close, the leads finder delivers only people with an email, from $3
 per 1,000 on the Free plan ($2.50 Starter, $2 Scale, $1.50 Business and up), and skips the rest free.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Sales Navigator Scraper with Emails](https://apify.com/b2bsearch/sales-navigator-search)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+<!-- actor-links:end -->

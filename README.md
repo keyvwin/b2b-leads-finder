@@ -153,6 +153,17 @@ Same data and the same Apify account, split by job:
 
 All of them install from one Claude Code marketplace: `claude plugin marketplace add keyvwin/b2bsearch-plugin`.
 
+<!-- actor-links:start -->
+## Apify Actors used here
+
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [Leads Scraper with Mobile Numbers & Emails](https://apify.com/b2bsearch/b2b-leads-with-phones)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [LinkedIn Sales Navigator Scraper with Emails](https://apify.com/b2bsearch/sales-navigator-search)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+<!-- actor-links:end -->
+
 ## License
 
 MIT. Issues and requests: the GitHub issue tracker of this repository. Actors and

@@ -138,3 +138,11 @@ CSV.
 - Flag `_employerUnconfirmed: true` rows: the profile no longer lists the matched
   employer, so the work address may be stale.
 - B2B outbound only.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+<!-- actor-links:end -->
