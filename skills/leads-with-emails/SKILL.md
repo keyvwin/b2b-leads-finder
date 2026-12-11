@@ -18,7 +18,8 @@ GitHub and Facebook links on record.
 | Business and up | $1.50 |
 
 A mobile number, when asked for and found, adds $5 / $4 / $3.50 / $3 per 1,000. Social
-links on lead rows are free. People without an email, repeats and note rows are free.
+links on lead rows are free until 25 Dec 2026, then $1.50 / $1.25 / $1 / $0.75 per
+1,000 leads that have one. People without an email, repeats and note rows are free.
 The tool description's price applies if it differs. Free plan: up to 100 rows per run
 (25 when an agent starts the run), 500 rows a month per account; see leads-playbook.
 
@@ -93,8 +94,9 @@ run.
   `updatedAfter`: see leads-playbook.
 - `includePhones` (off by default): verified mobile numbers on the leads, charged only
   on leads that have one; see leads-with-phones. Left off, the row says `phoneOnRecord`.
-- `includeSocialLinks` (on unless turned off): the X, GitHub and Facebook links, free.
-  Off, the row says `socialLinksOnRecord`.
+- `includeSocialLinks` (on unless turned off): the X, GitHub and Facebook links, free until
+  25 Dec 2026, then charged only on leads that have one. Off, the row says
+  `socialLinksOnRecord`.
 - `apolloUrl`: see import-saved-search.
 
 ## Account-based lists

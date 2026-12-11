@@ -121,7 +121,9 @@ On `people-database-search` and `sales-navigator-search` the person row is the `
 $10.50 / $9.15 / $7.50 per 1,000 (Free and Starter / Scale / Business and up); phones and
 social links on the `contacts` tier are not charged separately. The leads finder's
 `includePhones` switch adds the mobile number at the mobile number price above, charged
-only on leads that have one. Social links on lead rows are free. With `includeEmails: false`
+only on leads that have one. Social links on lead rows are free until 25 Dec 2026, then
+$1.50 / $1.25 / $1 / $0.75 per 1,000 leads that have one (`includeSocialLinks`, on unless
+turned off). With `includeEmails: false`
 `domain-to-decision-makers` returns people without addresses and without the email charge.
 The tool description's price applies if it differs from this table.
 
