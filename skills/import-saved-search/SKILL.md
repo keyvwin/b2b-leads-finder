@@ -1,6 +1,6 @@
 ---
 name: import-saved-search
-description: Run a saved people search from a pasted URL. An Apollo people-search URL goes into b2bsearch--b2b-leads-finder (apolloUrl) and comes back as leads with a live email on every row; a Sales Navigator lead-search URL goes into b2bsearch--sales-navigator-search (salesNavigatorUrl) with a free count first. The filters written in the URL are read and the rows come from the b2bsearch database; no seat, login or cookies are used. Use when the user pastes an app.apollo.io/#/people link or a /sales/search/people link, or says "run my saved search", "import this search", "get emails for this search", "I built the list in another tool".
+description: Apollo and Sales Navigator search import. Run a saved people search from a pasted URL, without a seat, login or cookies. An Apollo people-search URL goes into b2bsearch--b2b-leads-finder (apolloUrl) and comes back as leads with a live email on every row; a Sales Navigator lead-search URL goes into b2bsearch--sales-navigator-search (salesNavigatorUrl) with a free count first. The filters written in the URL are read and the rows come from the b2bsearch database. Use when the user pastes an app.apollo.io/#/people link or a /sales/search/people link, or says "export my Apollo search", "Apollo alternative", "Sales Navigator export with emails", "run my saved search", "get emails for this search", "I built the list in another tool".
 ---
 
 # Import a saved search

@@ -1,6 +1,6 @@
 ---
 name: weekly-top-up
-description: Keep a lead list growing without repeats. Reruns the same search on b2bsearch--b2b-leads-finder, b2bsearch--b2b-leads-with-phones, b2bsearch--people-database-search or b2bsearch--sales-navigator-search with excludeDatasets set to every earlier run, so nobody already delivered is delivered or charged again; checks the free count first, keeps a small ledger of dataset ids, and pushes the new rows to the sheet or CRM the user names. Use for "new leads every week", "top up my list", "only people I don't have yet", "refresh the list monthly", "add this week's leads to my sheet", "send the new leads to our CRM".
+description: New leads every week without repeats, into a sheet or a CRM such as HubSpot, Pipedrive, Salesforce or Attio. Reruns the same search on b2bsearch--b2b-leads-finder, b2bsearch--b2b-leads-with-phones, b2bsearch--people-database-search or b2bsearch--sales-navigator-search with excludeDatasets set to every earlier run, so nobody already delivered is delivered or charged again; checks the free count first, keeps a small ledger of dataset ids, and pushes the new rows through the sheet or CRM connector the user names, or as a CSV to import. Use for "new leads every week", "top up my list", "only people I don't have yet", "refresh the list monthly", "add this week's leads to my sheet", "send the new leads to HubSpot".
 ---
 
 # Weekly top-up

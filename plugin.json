@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "b2b-leads-finder",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "B2B lead finder for Cursor, Claude Code and Grok Bot. Lead generation from your ideal customer profile: a prospect list builder for cold email and cold calling lists. Lead lists with emails, B2B leads with phone numbers, saved-search import, weekly top-ups. Free counts, pay per lead on Apify.",
   "author": {
     "name": "b2bsearch",
